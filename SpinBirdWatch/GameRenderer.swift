@@ -3,6 +3,7 @@ import SwiftUI
 struct GameRenderer {
     let state: GameState
     let config: GameConfig
+    let showsSpeed: Bool
 
     func draw(in context: GraphicsContext, size: CGSize) {
         drawBackground(in: context, size: size)
@@ -14,7 +15,9 @@ struct GameRenderer {
             drawOverlay(in: context, size: size)
         }
 
-        drawSpeed(in: context, size: size)
+        if showsSpeed {
+            drawSpeed(in: context, size: size)
+        }
     }
 
     private func drawBackground(in context: GraphicsContext, size: CGSize) {

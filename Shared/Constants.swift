@@ -5,7 +5,6 @@ enum GameConstants {
     static let birdXRatio: Double = 0.32
     static let pipeWidth: Double = 34
     static let minPipeSegmentHeight: Double = 52
-    static let maxPipeSegmentHeight: Double = 66
     static let minPipeGapHeight: Double = 38
     static let pipeCapHeight: Double = 12
     static let pipeCapOverhang: Double = 5

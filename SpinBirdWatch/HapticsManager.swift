@@ -9,8 +9,8 @@ struct HapticsManager {
         switch event {
         case .scored:
             WKInterfaceDevice.current().play(.success)
-        case .collision:
-            WKInterfaceDevice.current().play(.failure)
+        case .newHighScore:
+            break
         case .gameOver:
             WKInterfaceDevice.current().play(.notification)
         }

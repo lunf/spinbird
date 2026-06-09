@@ -15,9 +15,6 @@ struct GameConfig: Codable, Equatable {
         highScore: 0
     )
 
-    static let userDefaultsKey = "SpinBird.GameConfig"
-    static let watchConnectivityKey = "gameConfig"
-
     func encodedData() -> Data? {
         try? JSONEncoder().encode(self)
     }

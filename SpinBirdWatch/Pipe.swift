@@ -1,7 +1,7 @@
 import Foundation
 
 struct Pipe: Identifiable, Equatable {
-    let id: UUID
+    let id: Int
     var x: Double
     var gapCenterY: Double
     var gapHeight: Double
@@ -9,7 +9,7 @@ struct Pipe: Identifiable, Equatable {
     var hasScored: Bool
 
     init(
-        id: UUID = UUID(),
+        id: Int,
         x: Double,
         gapCenterY: Double,
         gapHeight: Double,
